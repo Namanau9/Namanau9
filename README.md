@@ -265,21 +265,21 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-15 UTC** · 26 public repositories (21 non-forks) · 292 indexed commits · 10 public PRs opened · 2 merged
+**2026-12-15 UTC** · 26 public repositories (21 non-forks) · 292 indexed commits · 11 public PRs opened · 3 merged
 
-**Level 5** · 417 XP · 83 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+**Level 5** · 427 XP · 73 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
 The dungeon starts 2025-12-14. Read down each week, then across. GitHub’s public calendar shows **33 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
 
-Python × 13 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2 · Unlisted × 1
+Python × 14 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2
 
 **Latest public pull requests**
 
+- **merged** · [Namanau9 #1](https://github.com/Namanau9/Namanau9/pull/1) · The Codebound Chronicles • illustrated profile and playable Outer Ring
 - **open** · [ghfind #692](https://github.com/FindAny/ghfind/pull/692) · fix(cli): wait for queued scans to complete
 - **open** · [ghfind #691](https://github.com/FindAny/ghfind/pull/691) · docs: clarify what the public ghfind checkout includes
 - **open** · [ghfind #690](https://github.com/FindAny/ghfind/pull/690) · test(python): read scoring fixtures as UTF-8
 - **open** · [freefall #273](https://github.com/walidboulanouar/freefall/pull/273) · Keep provider HTTP pools isolated by event loop
-- **open** · [freefall #241](https://github.com/walidboulanouar/freefall/pull/241) · Commit task changes and history together
 
 **Recently pushed repositories** · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01) · [nlp](https://github.com/Namanau9/nlp) (2026-10-21)
 
@@ -314,7 +314,7 @@ Python × 13 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2 · U
 ## Quest journal
 
 - **Completed** · Zenera Labs internship, competition entries and the VoxStream recording workflow.
-- **Active trail** · Latest public work appears in the [review queue](#impact-report). ghfind is the most recent submission in this snapshot.
+- **Active trail** · Latest public work appears in the [review queue](#impact-report). Namanau9 is the most recent submission in this snapshot.
 - **Upcoming** · Practice load testing and learn which parts of a backend fail first under pressure.
 - **Legendary** · Build production systems that recover gracefully, explore AI security and keep contributing upstream.
 
