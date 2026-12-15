@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Outer Ring • Naman AU</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="world.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header><a href="https://github.com/Namanau9">AU<span>///</span></a> THE CODEBOUND CHRONICLES <button id="bag">Inventory <kbd>I</kbd></button></header>
+<main>
+<section aria-label="Outer Ring">
+<div class="mast"><div><small>BLR &nbsp; / &nbsp; 12° N &nbsp; + &nbsp; 77° E</small><h1>THE OUTER RING</h1></div><b id="score"></b></div>
+<div id="map" aria-label="Select any district to travel there">
+<img src="art/ring.svg" alt="Ten stations connected by roads. Select a station or use arrow keys.">
+<div id="player"><svg viewBox="0 0 8 12" aria-hidden="true"><path d="M2 0h4v1h1v1h1v1H7v3H6v1h2v3H7v2H5v-2H3v2H1v-2H0V7h2V6H1V3H0V2h1V1h1Z"/><path fill="#ff5722" d="M2 3h5v1H2z"/><path fill="#e5ff00" d="M1 6h4v1H4v2H2V7H1zM1 11h2v1H1zM5 11h2v1H5z"/><path fill="white" d="M2 4h4v1H2zM0 8h1v1H0zM7 8h1v1H7z"/></svg></div>
+</div>
+<div class="hint"><span>↑ ↓ ← → &nbsp; MOVE &nbsp; / &nbsp; TAP TO TRAVEL</span><button id="relay">Relay ↗</button></div>
+<p id="brief">Recover seven signals to reconnect the rooftop relay. Visit a station and answer its keeper. Read the field notes for clues.</p>
+<footer><a href="https://github.com/Namanau9/Namanau9">Read the dossier ↗</a> <button id="reset">Restart</button></footer>
+</section>
+<aside aria-live="polite" id="panel"></aside>
+</main>
+<dialog><form method="dialog"><button>Close ×</button></form><h2>Inventory</h2><div id="items"></div></dialog>
+</body></html>
