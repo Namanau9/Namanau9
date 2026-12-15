@@ -1,190 +1,350 @@
-<!-- ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ -->
-<!-- 🎮 RPG PROFILE — NAMAN A U · "THE NEURAL BATTLEMAGE"                        -->
-<!-- ⚙ Theme: high-fantasy × cyberpunk game interface                            -->
-<!-- 🎨 HUD RESKIN: stats theme= synthwave | dracula | radical | merko |     -->
-<!--              tokyonight | highcontrast ... (github-readme-stats themes)     -->
-<!-- 🏆 TROPHY CASE: onepiece | alduin | matrix | dracula ...                    -->
-<!-- ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ -->
+![Naman AU • The Codebound Chronicles. An engineer looks out over a ruined server city.](docs/art/cover.jpg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=550&size=20&pause=900&color=F7D488&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+EPIC+PROFILE+LOADED...+%E2%80%A2+CLASS+%3A+NEURAL+BATTLEMAGE;%F0%9F%A7%A0+AI%2FML+Enthusiast+%E2%80%A2+Quick+Learner+%E2%80%A2+Builder+of+Neural+Magic;%F0%9F%8C%B1+Leveling+%3A+B.E.+AI+%26+ML+%E2%80%A2+CGPA+9.42%2F10;%F0%9F%93%9C+Seeking+Parties+for+Co-op+AI+Quests+%E2%9A%94%EF%B8%8F" alt="Typing Spell" width="720"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/art/boot1.svg">
+  <img src="docs/art/boot0.svg" alt="Bengaluru, India • Building. Learning. Evolving.">
+</picture>
 
-<h2 align="center">⌜ NAMAN A U ⌟ &nbsp;·&nbsp;</h2>
+> “In a world of broken systems, someone has to build better ones.”
 
----
+I'm **Naman AU**, a software engineer in Bengaluru and former AI Engineer Intern at **Zenera Labs**. I build the backend between a model and the person using it. I led backend development and system design for [ModelHunter](#modelhunter) and built [VoxStream](#voxstream), a Hindi–English transcription studio.
 
-## 🪪 CHARACTER SHEET
+[**LinkedIn**](https://www.linkedin.com/in/namanau) · [Email](mailto:Namanau9@gmail.com) · [Work experience](#guild-history) · [Open source](#impact-report) · [Try the studio](https://voxstream-hazel.vercel.app/)
 
-| Entry | Value |
-| :--- | :--- |
-| 🛡️ **UNIT ID** | `NAM-2077` |
-| 🧙 **CLASS** | `Neural Battlemage` — Full-Stack Engineer × AI/ML Specialist |
-| 🏰 **FACTION** | *CSE (AI & ML)* |
-| 🌍 **REALM** | 🇮🇳 |
-| 🎯 **CURRENT QUEST** | Ascension to Graduation — *EXP drop due 2027* |
-| ⚖️ **ALIGNMENT** | Lawful-Good Researcher ⁄ Chaotic-Innovative Builder |
-| 🧬 **RACE** | Human · Sub-race: *Night Owl (Caffeine-Infused)* |
+[![Play the adventure • Explore Bengaluru’s Outer Ring](docs/art/play.svg)](https://namanau9.github.io/Namanau9/)
 
-> 🍥 **VITALS** &nbsp;·&nbsp; `❤️ ENERGY ████████░░` &nbsp; `🧠 FOCUS █████████░` &nbsp; `☕ CAFFEINE ∞/∞` &nbsp; `⭐ MOTIVATION █████████░`
-> 🌀 **Passives:** `Quick Learner` (+3 EXP on any new framework) · `Ship-It Mentality` (build → deploy → iterate) · `Curiosity Overflow` (stacks infinitely).
+## Start adventure
 
----
+[▶ START ADVENTURE](#start-adventure) / [CHARACTER PROFILE](#character-profile) / [WORLD MAP](#world-map) / [QUEST LOG](#quest-log) / [SKILL TREE](#skill-tree)  
+[INVENTORY](#inventory) / [BOSS BATTLES](#boss-battles) / [IMPACT REPORT](#impact-report) / [HALL OF FAME](#hall-of-fame) / [CONTACT PLAYER](#contact-player)
 
-## ⚔️ ATTRIBUTES
+The Outer Ring has gone quiet. Seven stations still hold a fragment of the last transmission. In the [game](https://namanau9.github.io/Namanau9/), recover all seven to power the rooftop relay. Here, every door is open.
 
-| Attribute | Governs | Power Level |
-| :--- | :--- | :--- |
-| **STR** ⚔️ | Backend Engineering · REST APIs · Data Guild | `█████████░` **9/10** |
-| **AGI** 🏹 | Frontend & Interface Enchantment | `███████░░░` **7/10** |
-| **INT** 🧠 | Algorithms · AI / ML Arcana | `█████████░` **9/10** |
-| **MANA** 🔮 | Problem-Solving · Systems (DSA · DBMS · OS · CN) | `████████░░` **8/10** |
-| **VIT** 🛡️ | Tooling · Git-fu · Deployment Spells | `███████░░░` **7/10** |
-| **CRAFT** 🎨 | Visual Artisanry (GIMP · Blender · Canva) | `█████░░░░░` **5/10** |
+## Character profile
 
----
+<img align="right" width="28%" src="docs/art/print8.jpg" alt="Naman’s game avatar with an orange visor">
 
-## 🌲 SKILL TREE — SPELLS & PASSIVES
+**AU–09** / Software Engineer · AI Artificer  
+**Subclass** AI/ML Engineer · Backend & Intelligent Systems  
+**Faction** Independent Builders · Chaotic Curious
 
-| Branch | Learned Spells |
-| :--- | :--- |
-| 🗣️ **Linguae** | Python · Java · C · SQL |
-| 🧠 **Neural Arcana** | TensorFlow · PyTorch · Scikit-learn · OpenCV · EfficientNet-B0 · CNNs · Random Forest · Transfer Learning |
-| 🧪 **Enchanting** | NumPy · Pandas · Matplotlib · Librosa |
-| 🏗️ **Backend Craft** | FastAPI · Flask · REST APIs · Streamlit |
-| 🎭 **Frontend Glamour** | React · Next.js · Tailwind CSS · Vite |
-| 🛡️ **Core Stats** | DSA · OOP · DBMS · Operating Systems · Computer Networks |
-| 🔧 **Forging** | Git · GitHub · Render · VS Code · Google Colab · Jupyter |
+I study B.E. Computer Science and Engineering (AI & ML) at **Global Academy of Technology**, Visvesvaraya Technological University, Bengaluru. **9.45 CGPA** · 2023–2027.
 
-## 🎒 INVENTORY — EQUIPPED GEAR
+Give me a sketchbook and I’ll draw a city. Give me a terminal and I’ll start wondering what happens to the last sentence somebody spoke if the city loses power halfway through a database write.
 
-<p align="center">
-  <a href="https://github.com/Namanau9?tab=repositories">
-    <img src="https://skillicons.dev/icons?i=python,java,c,sqlite,fastapi,flask,react,nextjs,tailwind,pytorch,tensorflow,sklearn,opencv,numpy,pandas,git,github,vite,vscode,jupyter,blender,vercel,linux&perline=12" alt="Equipped Gear"/>
-  </a>
-</p>
+**Passive** Turning ideas into working systems.  
+**Weakness** “One more feature before deployment.”
 
-> 🧪 *Also stashed in the vault:* Streamlit · Matplotlib · Librosa · GIMP · Canva · Google Colab · Render
-
----
-
-## 🗺️ QUEST LOG — LEGENDARY CAMPAIGNS
-
-### ✅ Q-01 · *EPIC* — 💀 The Seven Masks of Emotion
-> **Boss:** *The Unreadable Mask* — a visage shifting through 7 emotions in live webcam time.
-> A production-ready **Face Emotion Recognition** system. EfficientNet-B0 read every face; FastAPI REST endpoints, confidence smoothing and CSV logging kept the sorcery honest; a responsive Next.js shell framed the ritual.
->
-> **Arsenal:** TensorFlow · FastAPI · Next.js · OpenCV &nbsp;|&nbsp; **Loot:** ✦ *Seven-Mask Oculus*
->
-> 🔗 [Relic: Face-Emo-Detector-V2](https://github.com/Namanau9/Face-Emo-Detector-V2)
-
-### ✅ Q-02 · *EPIC* — 📜 The Chronicle of Atomic Ages
-> **Boss:** *Data Chaos Elemental* + *The Static Fog*.
-> An educational **Nuclear Insights Dashboard**: interactive weaponry maps, timelines, quizzes — and an AI sage that translates diplomacy into plain words.
->
-> **Arsenal:** Python · FastAPI · React · Vite &nbsp;|&nbsp; **Loot:** ✦ *Deployed to the Render Cloud*
->
-> 🔗 [Relic: nuclear-insights-dashboard](https://github.com/Namanau9/nuclear-insights-dashboard)
-
-### ✅ Q-03 · *LEGENDARY* — 🌾 The Oracle of Harvest
-> **Boss:** *The Rust-Fiend* — stunned and seized at **~98% validation accuracy**.
-> A **Crop Disease Detection** platform (EfficientNet-B0, transfer-learning on PlantVillage) that brands each plant with a confidence score and prescribes the right treatment.
->
-> **Arsenal:** PyTorch · EfficientNet-B0 · Streamlit &nbsp;|&nbsp; **Loot:** ✦ *Oracle's Sigil*
->
-> 🔗 [Relic: Crop-Disease Repo](https://github.com/Namanau9?tab=repositories)
-
-### ✅ Q-04 · *RARE* — 🩺 The Trembling Voice (Parkinson's Detection)
-> **Boss:** *The MDVP Spectre* — 22 acoustic biomarkers hiding in a single breath.
-> A screening sigil built on Random Forest with ROC-AUC evaluation, secure voice uploads and confidence-based predictions.
->
-> **Arsenal:** Random Forest · Flask · Scikit-learn &nbsp;|&nbsp; **Loot:** ✦ *Healer's Sigil*
->
-> 🔗 [Relic: Parkinsons-Voice-Analyser](https://github.com/Namanau9/Parkinsons-Voice-Analyser)
-
-### 🚧 Q-05 · *MYTHIC* — 🐉 Model Hunter (Open Campaign)
-> Track, hunt and de-fang *poisoned models* and *evasion attacks* — an autonomous **Adversarial Machine-Learning Security** arena, still being sharpened.
->
-> **Arsenal:** Python · Adversarial-ML Stack &nbsp;|&nbsp; **Loot:** 🏆 *Manifesting*
->
-> 🔗 [Relic: Model_Hunter](https://github.com/Namanau9/Model_Hunter)
-
-### ✅ Q-06 · *RARE* — 🗝️ Cipher's Cloak (CloakTalk)
-> **Boss:** *The Eavesdropper.* Privacy-first messaging with end-to-end encryption, a Google-OAuth gate, and a 6-digit PIN vault over Socket.IO whispers.
->
-> **Arsenal:** React · Node.js · Socket.IO · SQL &nbsp;|&nbsp; **Loot:** ✦ *Seal of Secrecy*
->
-> 🔗 [Relic: CloakTalk](https://github.com/Namanau9/CloakTalk)
-
-### ✅ Q-07 · *RARE* — 🖼️ Herald of Pixels (Portfolio)
-> A digital doppelgänger forged in TypeScript + React land — part identity, part grimoire of adventures.
->
-> 🔗 [Relic: Pixel_Portfolio](https://github.com/Namanau9/Pixel_Portfolio)
-
----
-
-## 🏆 ACHIEVEMENTS & TROPHIES
-
-| 🏅 Achievement | Faction | Year |
-| :--- | :--- | :--- |
-| Machine Learning Foundation | Infosys Springboard | 2025 |
-| Introduction to Large Language Models | Google Cloud | — |
-| Introduction to Generative AI | Google Cloud | — |
-| Computer Networking | Scaler | — |
-
-
----
-
-## ⚔️ CURRENT CAMPAIGN & PARTY
-
-- 🔭 **Guild Request:** Join my **AI co-op quests** — full-stack AI apps · ML pipelines · GenAI experiments.
-- 🌱 **Training stance:** "Currently learning many things" is how I rest.
-- 🤖 **Class traits:** AI/ML Enthusiast · Quick Learner · Eager to Learn, Build & Innovate.
-- 🐉 **Final Boss telegraphed:** 2027 — Graduation. Then… the open world.
-
-> 🛡️ *Summon me via the guild beacons —*
->
-> [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/namanau) &nbsp;·&nbsp;
-> [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/namanau_9) &nbsp;·&nbsp;
-> 📧 `Namanau9@gmail.com`
-
----
-
-## 📺 GAME HUD — LIVE WIDGETS
-
-> *The HUD refreshes from the Server of Stats on every page load. Integrity rolls happen automatically.*
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Namanau9&theme=synthwave&show_icons=true&hide_border=true&count_private=false&include_all_commits=false&rank_icon=github" alt="Character Stats" height="185"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Namanau9&theme=synthwave&hide_border=true&layout=compact&langs_count=6" alt="Known Spell Schools" height="185"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Namanau9&theme=synthwave&hide_border=true" alt="Adventuring Streak"/>
-</p>
-
-> 🎵 *A wandering bard offers a proverb:* &nbsp; ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<br clear="right">
 
 <details>
-<summary>🔧 <b>HUD UPGRADE NOTES — keep the interface legendary</b></summary>
+<summary>Inspect eight attributes</summary>
 
-- 🎨 **Reskin the HUD:** swap `theme=synthwave` (cyber gold-pink) for `dracula`, `radical`, `merko` (matrix green), `highcontrast`, or `tokyonight`. Trophies: `onepiece` → `alduin` (dragon-gold), `matrix`, `dracula`.
-- ⏱️ **Activity Aura (WakaTime):** link your WakaTime API key and add a "Wakatime card" (with `theme=nord` or `dark`) to render live coding hours as an energy gauge.
-- 🗺️ **Living World Map:** embed `github-readme-activity-graph` with a neon theme for a glowing contribution terrain.
-- 🏟️ **Arena Leaderboards:** add LeetCode / Codeforces stat cards as "Tournament Rankings" (e.g., `leetcode-stats-card`).
-- 🌀 **Frailty Ward:** `github-readme-stats.vercel.app` is legacy / occasionally slow; the maintained fork **[stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended)** keeps the same API with new themes — swap hosts if the classic cards ever dim.
-- 📜 **Resume Scroll:** drop `resume_npdf.pdf` into a `docs/` folder and link it here as a *"Legendary Tome — downloadable"*.
+| Attribute | Field evidence |
+|---|---|
+| Problem-solving | Separate tentative speech from saved text in VoxStream. |
+| Backend engineering | Connect a model registry to repeatable evaluations. |
+| Artificial intelligence | Compare predictions before and after input changes. |
+| System design | Define when a client can safely say “saved”. |
+| Full-stack development | Carry a dataset from a FastAPI endpoint to a React chart. |
+| Adaptability | Switch between live audio, webcam frames and tabular data. |
+| Creativity | Teach simulated cars to drive by evolving their controllers. |
+| Debugging | Inspect confidence history when predictions flicker. |
 
 </details>
 
----
+## World map
 
-<p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=Namanau9&label=REALM%20VISITORS&countColor=%23D9A441" alt="Realm Visitors"/>
-  &nbsp;·&nbsp;
-  <a href="https://buymeacoffee.com/namanau9"><b>☕ Buy this hero a potion</b></a>
-</p>
+![The Outer Ring. Follow the top road east from the Citadel, then west from the Frontier.](docs/art/ring.svg)
 
-<p align="center">
-  <sub>⚔️ Forged in Markdown · Realm of GitHub · <code>STR ▸ INT ▾ HONOR</code> · Naman A U · MMXXVI</sub>
-</p>
+| Eastbound | Westbound |
+|---|---|
+| [01 Academy Citadel](#character-profile) · Education | [06 Deployment Frontier](#deployment-engineer) · DevOps |
+| [02 Python Forest](#code-warrior) · Programming | [07 Zenera Guild](#guild-history) · Internship |
+| [03 Neural Wastelands](#face-emotion-detector-v2) · Machine learning | [08 ModelHunter Arena](#modelhunter) · ML evaluation |
+| [04 Backend Fortress](#system-architect) · Backend | [09 Research Archives](#parkinsons-voice-analyser) · Voice research |
+| [05 Database Mines](#database-alchemist) · Data | [10 Uncharted Territory](#quest-journal) · Next steps |
+
+## Quest log
+
+### ModelHunter
+
+<img align="left" width="24%" src="docs/art/print1.jpg" alt="The bounty on a bad prediction • mission 1">
+
+**01 / The bounty on a bad prediction** · Backend lead · runnable with Docker
+
+*A model can look excellent on clean inputs. What happens when the input changes just enough to fool it?*
+
+I led backend development and system design for an autonomous adversarial ML evaluation platform. A FastAPI registry connects PyTorch checkpoints to datasets and evaluation runs. SQLAlchemy stores the history in SQLite.
+
+Compare clean and adversarial accuracy, inspect confidence shifts and export the same run as PDF, HTML or CSV. The registry supports CNN, ResNet18 and MobileNetV2.
+
+[Repository](https://github.com/Namanau9/Model_Hunter)
+
+<br clear="left">
+
+### Parkinson’s Voice Analyser
+
+<img align="left" width="24%" src="docs/art/print2.jpg" alt="The Silent Signal • mission 2">
+
+**02 / The Silent Signal** · Research prototype · ICITEEB 2026 acceptance
+
+*What can a sustained vowel tell us once we trim the silence?*
+
+I built a Flask pipeline to clean recordings, extract 22 acoustic features including jitter and shimmer, and classify them with a scikit-learn Random Forest. I evaluated discrimination with ROC-AUC.
+
+The interface returns a prediction and confidence. Microphone conditions and population differences limit interpretation. This is a research prototype with no claim of clinical validation.
+
+[Repository](https://github.com/Namanau9/Parkinsons-Voice-Analyser)
+
+<br clear="left">
+
+### Face Emotion Detector V2
+
+<img align="left" width="24%" src="docs/art/print3.jpg" alt="The Face Protocol • mission 3">
+
+**03 / The Face Protocol** · Render frontend
+
+*The camera sees a new face every frame. The person sitting there hasn’t moved.*
+
+I connected webcam frames from Next.js to an OpenCV and FastAPI pipeline. TensorFlow training supports EfficientNetB0 and MobileNetV2 for seven expression classes.
+
+A rolling average steadies the display. A history graph and CSV export let you inspect the predictions. Labels describe visible expressions, not someone’s inner state.
+
+[Repository](https://github.com/Namanau9/Face-Emo-Detector-V2) / [Open app](https://face-emotion-frontend.onrender.com/)
+
+<br clear="left">
+
+### Nuclear Insights
+
+<img align="left" width="24%" src="docs/art/print4.jpg" alt="Nuclear Frontier • mission 4">
+
+**04 / Nuclear Frontier** · Educational dashboard · Render deployment documented
+
+*A policy statistic means little without a date and a story.*
+
+I built REST endpoints over local CSV and JSON datasets, then connected them to a React and Vite dashboard. FastAPI also serves an educational chat endpoint.
+
+Readers can move from charts to historical events and test their understanding with a quiz. The data is a snapshot.
+
+[Repository](https://github.com/Namanau9/nuclear-insights-dashboard)
+
+<br clear="left">
+
+### CloakTalk
+
+<img align="left" width="24%" src="docs/art/print5.jpg" alt="Ghost Network • mission 5">
+
+**05 / Ghost Network** · Runnable chat app
+
+*Signing in and unlocking a conversation are two different events.*
+
+I paired Google OAuth with a six-digit session lock in a React and Vite client. Express and SQLite support the app, while Socket.IO handles real-time events over transports including WebSockets.
+
+People can exchange messages, see who’s online and watch typing indicators. The repo documents its browser cryptography design. I make no independent security guarantee.
+
+[Repository](https://github.com/Namanau9/CloakTalk)
+
+<br clear="left">
+
+### HealthOS
+
+<img align="left" width="24%" src="docs/art/print6.jpg" alt="The Living Database • mission 6">
+
+**06 / The Living Database** · Zenera Labs · internship complete
+
+*A schema change can ripple through every service that reads it.*
+
+At Zenera Labs I contributed database schema changes and CI testing, working with the team through pull requests.
+
+The checks gave reviewers a way to catch database regressions before integration. Employer code, records and internal review links stay private.
+
+[Guild record](#guild-history)
+
+<br clear="left">
+
+### VoxStream
+
+<img align="left" width="24%" src="docs/art/print7.jpg" alt="Echo Protocol • mission 7">
+
+**07 / Echo Protocol** · Vercel studio
+
+*Hindi and English can share a sentence. A live transcript has to leave room to change its mind.*
+
+I streamed 16 kHz microphone audio over a WebSocket to FastAPI. The local path uses Silero voice activity detection and Faster-Whisper. React replaces provisional words and appends final segments in order.
+
+PostgreSQL commits the recording before the app confirms completion. The speaker can reopen and edit the transcript in a personal library.
+
+[Repository](https://github.com/Namanau9/real_time_Transcription) / [Open app](https://voxstream-hazel.vercel.app/)
+
+<br clear="left">
+
+### Side contracts
+
+- [EvoDrive](https://github.com/Namanau9/Evo-Drive) · Wire raycast sensors to small neural networks. Let selection and mutation decide who gets another lap.
+- [Natural language to SQL](https://github.com/Namanau9/nl_to_sql) · Take a question from schema discovery through SQL validation to a read-only result and an explanation.
+- [AI Workforce Simulator](https://github.com/Namanau9/ai-workforce-simulator) · Visit another experiment from my time working on AI applications.
+
+## Guild history
+
+![August to October 2026 • Zenera Labs](docs/art/guild.svg)
+
+**Zenera Labs · AI Engineer Intern · Bengaluru · August–October 2026 · Completed**
+
+I worked with the team on AI applications including natural-language analytics, contract analysis and agent management. On [HealthOS](#healthos), I worked on database schemas and CI tests. The hard part was thinking beyond the table I was changing to the code that depended on it.
+
+My takeaway from review was practical. When proposing a database change, show the reviewer which behaviour the tests protect. The [analytics assistant](https://github.com/Namanau9/nl_to_sql) shows a related decision in public code. It puts validation and a read-only database role between generated SQL and execution.
+
+## Skill tree
+
+![Six connected paths from AU–09 to programming, APIs, ML, databases, UI and deployment](docs/art/tree.svg)
+
+#### Code Warrior
+
+Python · Java · C · JS · TypeScript · DSA — [Field record](#side-contracts)
+
+#### System Architect
+
+FastAPI · Flask · REST · Auth · WebSockets — [Field record](#modelhunter)
+
+#### Neural Mage
+
+PyTorch · TensorFlow · CNNs · scikit-learn — [Field record](#parkinsons-voice-analyser)
+
+#### Database Alchemist
+
+SQL · PostgreSQL · SQLite · SQLAlchemy — [Field record](#voxstream)
+
+#### Interface Crafter
+
+React · Next.js · Vite · Tailwind CSS — [Field record](#nuclear-insights)
+
+#### Deployment Engineer
+
+Git · Docker · Actions · Render · Vercel — [Field record](#voxstream)
+
+**Developing** NLP and adversarial ML through [coursework](https://github.com/Namanau9/nlp) and [ModelHunter](#modelhunter).  
+**Next unlocks** Load testing, distributed systems and failure recovery.
+
+## Inventory
+
+![Twelve illustrated equipment slots, from the Python Blade to a pocket sketchbook](docs/art/gear.svg)
+
+<details>
+<summary>Open the equipment manual · 12 items</summary>
+
+- **Python Blade** · Cuts a notebook down to a repeatable pipeline.
+- **Java Hammer** · For data structures that need a firm contract.
+- **FastAPI Staff** · Casts a typed request. Returns a very specific complaint.
+- **Postgres Shield** · Blocks half-written recordings with a transaction.
+- **Docker Crate** · Carries the studio and its dependencies together.
+- **Git Rewinder** · Replays history. Does not undo the meeting.
+- **Neural Gauntlet** · Equips a PyTorch checkpoint for the arena.
+- **React Rig** · Swaps a tentative word without losing the whole transcript.
+- **Debug Terminal** · Reveals the stack trace you scrolled past.
+- **Coffee Potion** · Night owl buff. Sleep debt stacks.
+- **Docs Scroll** · Lets tomorrow’s me boot the project.
+- **Sketchbook** · Spawns a new world in the margin.
+
+</details>
+
+## Boss battles
+
+![Three pixel bosses • Flicker, the Echo and the False Oracle](docs/art/boss.svg)
+
+**01 / Flicker** · [Face Protocol](#face-emotion-detector-v2)  
+Even adjacent frames can disagree. The confidence history makes the jumps visible. I smoothed predictions over a rolling window so a single frame has less sway. The cost is a little lag when the expression really changes.
+
+**02 / The Echo** · [VoxStream](#voxstream)  
+“Meet me at” becomes “meet me at five.” Append both and you’ve invented a stutter. Trace the events and you’ll find two different promises. I replace partial text, append sequenced finals and wait for the database commit before reporting a save. A finished sentence and a saved recording need different signals.
+
+**03 / The False Oracle** · [ModelHunter](#modelhunter)  
+A clean accuracy score hides how a model responds to changed inputs. I built the evaluation flow around comparing runs, keeping confidence shifts alongside accuracy and retaining the results for inspection. A score only makes sense with the conditions that produced it.
+
+## Impact report
+
+![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
+
+**2026-12-15 UTC** · 26 public repositories (21 non-forks) · 292 indexed commits · 10 public PRs opened · 2 merged
+
+**Level 5** · 417 XP · 83 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+
+The dungeon starts 2025-12-14. Read down each week, then across. GitHub’s public calendar shows **33 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
+
+Python × 13 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2 · Unlisted × 1
+
+**Latest public pull requests**
+
+- **open** · [ghfind #692](https://github.com/FindAny/ghfind/pull/692) · fix(cli): wait for queued scans to complete
+- **open** · [ghfind #691](https://github.com/FindAny/ghfind/pull/691) · docs: clarify what the public ghfind checkout includes
+- **open** · [ghfind #690](https://github.com/FindAny/ghfind/pull/690) · test(python): read scoring fixtures as UTF-8
+- **open** · [freefall #273](https://github.com/walidboulanouar/freefall/pull/273) · Keep provider HTTP pools isolated by event loop
+- **open** · [freefall #241](https://github.com/walidboulanouar/freefall/pull/241) · Commit task changes and history together
+
+**Recently pushed repositories** · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01) · [nlp](https://github.com/Namanau9/nlp) (2026-10-21)
+
+[Activity and scoring notes](MAINTENANCE.md)
+
+**What changed for the person at the keyboard**
+
+| System | What the user can do |
+|---|---|
+| ModelHunter | Compare results across three supported model families and take the evidence away in three report formats. |
+| VoxStream | Speak in two languages, see revisions arrive, then reopen the saved text for corrections. |
+| Face Protocol | Review seven expression classes over time and take the history into a spreadsheet. |
+| HealthOS | Review schema work alongside automated checks. |
+
+**Open source** · I proposed [keeping task changes and history together](https://github.com/walidboulanouar/freefall/pull/241), [reporting malformed replay events by line](https://github.com/walidboulanouar/freefall/pull/218) and [clarifying contributor setup for Rope](https://github.com/python-rope/rope/pull/1021). Follow each review for its current status.
+
+## Hall of fame
+
+![Six trophies for competition results, academics, internship, research and merged work](docs/art/trophies.svg)
+
+| Unlock | Record |
+|---|---|
+| Arena Champion | **1st place** · GAT Departmental Project Competition · October 2026 |
+| Returning Challenger | **2nd place** · GAT Departmental Project Competition · November 2025 |
+| Academic Ascension | **9.45 CGPA** · Computer Science and Engineering (AI & ML) |
+| Guild Graduate | Completed the Zenera Labs internship · October 2026 |
+| Research Explorer | “Early Detection of Parkinson’s Disease Using Machine Learning on Voice Biomarkers” · **Accepted at ICITEEB 2026** |
+| Relentless Builder | [Merged public pull requests](https://github.com/pulls?q=is%3Apr+author%3ANamanau9+is%3Amerged) · see the live count above |
+
+**Certifications** · Infosys Springboard — Machine Learning Foundation · Google Cloud — Introduction to Generative AI and Introduction to Large Language Models · Scaler — Computer Networking
+
+## Quest journal
+
+- **Completed** · Zenera Labs internship, competition entries and the VoxStream recording workflow.
+- **Active trail** · Latest public work appears in the [review queue](#impact-report). ghfind is the most recent submission in this snapshot.
+- **Upcoming** · Practice load testing and learn which parts of a backend fail first under pressure.
+- **Legendary** · Build production systems that recover gracefully, explore AI security and keep contributing upstream.
+
+![Off duty • Save point 09](docs/art/off.svg)
+
+I play games to explore somebody else’s world and draw when I want to make my own. Gym days are for physical XP. Jogging clears the mental cache. Then I get back to the desk and try one small AI experiment. “Small” has a poor track record.
+
+<details>
+<summary>▧ A loose panel behind the terminal</summary>
+
+> The last librarian at Deployment Frontier says “Your future self has filed a documentation issue.”
+
+**Secret boss** · The Last Tiny Change  
+**Cheat code** · Write down the idea. Close the laptop.  
+**Gravestone** · Here lies a bug that only lived on my machine. It took the machine with it.
+
+Patch 01 · The old Neural Battlemage left a sketchbook at the west gate. Visit the unknown district before collecting a signal to find it.
+
+</details>
+
+## Contact player
+
+![Communications terminal online](docs/art/contact.svg)
+
+> Every legendary campaign begins with a conversation.
+
+I’m interested in software engineering roles, backend and AI collaborations, and open-source projects. Send me a problem you’re working on or a repo I can run.
+
+[**Namanau9@gmail.com**](mailto:Namanau9@gmail.com) · [LinkedIn](https://www.linkedin.com/in/namanau) · [GitHub](https://github.com/Namanau9) · [VoxStream](https://voxstream-hazel.vercel.app/) · [Face Protocol](https://face-emotion-frontend.onrender.com/)
+
+<img src="docs/art/print9.jpg" width="220" alt="AU–09 watches the signal return to the city at sunset">
+
+**END OF TRANSMISSION. THE NEXT QUEST AWAITS.** [↟ Respawn](#start-adventure)

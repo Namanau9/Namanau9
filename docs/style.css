@@ -13,7 +13,7 @@ button:hover,button:focus-visible{background:var(--signal);color:var(--ink)}
 :focus-visible{outline:4px solid #9d4edd;outline-offset:2px}
 kbd{color:var(--acid)}
 .mast{margin:12px 0 20px;align-items:end}
-h1,h2{font-family:Impact,'Arial Black',sans-serif;font-weight:400;letter-spacing:.01em;line-height:1;margin:6px 0 0}
+h1,h2{font-family:Impact,'Arial Black',system-ui,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1;margin:6px 0 0}
 h1{font-size:min(5.6vw,86px);white-space:nowrap;transform:scaleX(.99);transform-origin:left;width:auto}
 h2{font-size:clamp(26px,2.3vw,40px);overflow-wrap:anywhere}
 small,.hint,footer,#score{font-size:13px;letter-spacing:.04em}
@@ -23,7 +23,7 @@ small,.hint,footer,#score{font-size:13px;letter-spacing:.04em}
 #map img{display:block;width:100%}
 .stop{position:absolute;transform:translate(-50%,-50%);width:19%;height:32%;background:transparent;border:none;padding:0}
 .stop:hover,.stop:focus-visible,.here{outline:2px dashed var(--acid);background:#e5ff000e}
-.stop.done:after{content:'✓';position:absolute;background:var(--acid);color:black;right:4%;top:4%;padding:0 4px}
+.stop.done:after{content:'âœ“';position:absolute;background:var(--acid);color:black;right:4%;top:4%;padding:0 4px}
 #player{position:absolute;width:4%;pointer-events:none;transform:translate(-50%,-95%);filter:drop-shadow(0 0 3px white);transition:left .25s,top .25s}
 #player svg{display:block;animation:idle 1s steps(2) infinite alternate}
 @keyframes idle{to{transform:translateY(-4px)}}
@@ -63,3 +63,5 @@ p{font-size:16px;margin:10px 0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
+
+@media(max-width:480px){h1{font-size:7vw}.mast small{font-size:10px}}
