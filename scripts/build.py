@@ -2,10 +2,11 @@
 
 import json
 import re
-from pathlib import Path
-from html import escape
 from datetime import date
-from art import plates, stats, coords
+from html import escape
+from pathlib import Path
+
+from art import coords, plates, stats
 
 
 def read(name):
@@ -83,7 +84,7 @@ The dungeon starts {a["start"]}. Read down each week, then across. GitHub’s pu
 
 {chr(10).join(map(pr_link, a["prs"]))}
 
-**Recently pushed repositories** · {" · ".join(f"[{n}]({d["github"]}/{n}) ({t})" for n, _, t, _ in latest)}
+**Recently pushed repositories** · {" · ".join(f"[{n}]({d['github']}/{n}) ({t})" for n, _, t, _ in latest)}
 
 [Activity and scoring notes](MAINTENANCE.md)"""
 legend = [f"[{i + 1:02} {n}](#{d['links'][i]})" for i, n in enumerate(d["places"])]

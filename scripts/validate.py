@@ -1,9 +1,9 @@
 """Offline checks for GitHub links, game data and local art."""
 
+import json
+import re
 from pathlib import Path
 from xml.etree import ElementTree
-import re
-import json
 
 readme = Path("README.md").read_text(encoding="utf8")
 world = json.loads(Path("data/world.json").read_text(encoding="utf8"))
@@ -11,7 +11,7 @@ snapshot = json.loads(Path("data/activity.json").read_text(encoding="utf8"))
 names = {r[0] for r in snapshot["repos"]}
 anchors = {
     re.sub(r"[^\w -]", "", s.lower()).replace(" ", "-")
-    for s in re.findall(r"^#+ (.+)$", readme, re.M)
+    for s in re.findall(r"^#+ (.+)$", readme, re.MULTILINE)
 }
 targets = re.findall(r'\]\(([^)]+)\)|(?:src|srcset)="([^"]+)"', readme)
 for first, second in targets:

@@ -15,7 +15,7 @@ I'm **Naman AU**, a software engineer in Bengaluru and former AI Engineer Intern
 
 ## Start adventure
 
-[▶ START ADVENTURE](#start-adventure) / [CHARACTER PROFILE](#character-profile) / [WORLD MAP](#world-map) / [QUEST LOG](#quest-log) / [SKILL TREE](#skill-tree)  
+[▶ START ADVENTURE](#start-adventure) / [CHARACTER PROFILE](#character-profile) / [WORLD MAP](#world-map) / [QUEST LOG](#quest-log) / [SKILL TREE](#skill-tree)<br>
 [INVENTORY](#inventory) / [BOSS BATTLES](#boss-battles) / [IMPACT REPORT](#impact-report) / [HALL OF FAME](#hall-of-fame) / [CONTACT PLAYER](#contact-player)
 
 The Outer Ring has gone quiet. Seven stations still hold a fragment of the last transmission. In the [game](https://namanau9.github.io/Namanau9/), recover all seven to power the rooftop relay. Here, every door is open.
@@ -24,15 +24,15 @@ The Outer Ring has gone quiet. Seven stations still hold a fragment of the last 
 
 <img align="right" width="28%" src="docs/art/print8.jpg" alt="Naman’s game avatar with an orange visor">
 
-**AU–09** / Software Engineer · AI Artificer  
-**Subclass** AI/ML Engineer · Backend & Intelligent Systems  
+**AU–09** / Software Engineer · AI Artificer<br>
+**Subclass** AI/ML Engineer · Backend & Intelligent Systems<br>
 **Faction** Independent Builders · Chaotic Curious
 
 I study B.E. Computer Science and Engineering (AI & ML) at **Global Academy of Technology**, Visvesvaraya Technological University, Bengaluru. **9.45 CGPA** · 2023–2027.
 
 Give me a sketchbook and I’ll draw a city. Give me a terminal and I’ll start wondering what happens to the last sentence somebody spoke if the city loses power halfway through a database write.
 
-**Passive** Turning ideas into working systems.  
+**Passive** Turning ideas into working systems.<br>
 **Weakness** “One more feature before deployment.”
 
 <br clear="right">
@@ -223,7 +223,7 @@ React · Next.js · Vite · Tailwind CSS — [Field record](#nuclear-insights)
 
 Git · Docker · Actions · Render · Vercel — [Field record](#voxstream)
 
-**Developing** NLP and adversarial ML through [coursework](https://github.com/Namanau9/nlp) and [ModelHunter](#modelhunter).  
+**Developing** NLP and adversarial ML through [coursework](https://github.com/Namanau9/nlp) and [ModelHunter](#modelhunter).<br>
 **Next unlocks** Load testing, distributed systems and failure recovery.
 
 ## Inventory
@@ -252,13 +252,13 @@ Git · Docker · Actions · Render · Vercel — [Field record](#voxstream)
 
 ![Three pixel bosses • Flicker, the Echo and the False Oracle](docs/art/boss.svg)
 
-**01 / Flicker** · [Face Protocol](#face-emotion-detector-v2)  
+**01 / Flicker** · [Face Protocol](#face-emotion-detector-v2)<br>
 Even adjacent frames can disagree. The confidence history makes the jumps visible. I smoothed predictions over a rolling window so a single frame has less sway. The cost is a little lag when the expression really changes.
 
-**02 / The Echo** · [VoxStream](#voxstream)  
+**02 / The Echo** · [VoxStream](#voxstream)<br>
 “Meet me at” becomes “meet me at five.” Append both and you’ve invented a stutter. Trace the events and you’ll find two different promises. I replace partial text, append sequenced finals and wait for the database commit before reporting a save. A finished sentence and a saved recording need different signals.
 
-**03 / The False Oracle** · [ModelHunter](#modelhunter)  
+**03 / The False Oracle** · [ModelHunter](#modelhunter)<br>
 A clean accuracy score hides how a model responds to changed inputs. I built the evaluation flow around comparing runs, keeping confidence shifts alongside accuracy and retaining the results for inspection. A score only makes sense with the conditions that produced it.
 
 ## Impact report
@@ -327,8 +327,8 @@ I play games to explore somebody else’s world and draw when I want to make my 
 
 > The last librarian at Deployment Frontier says “Your future self has filed a documentation issue.”
 
-**Secret boss** · The Last Tiny Change  
-**Cheat code** · Write down the idea. Close the laptop.  
+**Secret boss** · The Last Tiny Change<br>
+**Cheat code** · Write down the idea. Close the laptop.<br>
 **Gravestone** · Here lies a bug that only lived on my machine. It took the machine with it.
 
 Patch 01 · The old Neural Battlemage left a sketchbook at the west gate. Visit the unknown district before collecting a signal to find it.

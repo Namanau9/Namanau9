@@ -1,9 +1,9 @@
 """Screen-print plates for the README and the playable world."""
 
+from collections import Counter
 from html import escape
 from pathlib import Path
 from random import Random
-from collections import Counter
 
 K, P, Y, O, V, G = "#111111", "#E8E6DF", "#E5FF00", "#FF5722", "#9D4EDD", "#777777"
 root = Path("docs/art")

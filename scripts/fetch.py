@@ -38,16 +38,16 @@ def collect():
     days = sorted(
         re.findall(r'data-date="([0-9-]{10})"[^>]*data-level="([0-4])"', html)
     )
-    today = dt.datetime.now(dt.timezone.utc).date()
+    today = dt.datetime.now(dt.UTC).date()
     if len(days) < 364 or abs((today - dt.date.fromisoformat(days[-1][0])).days) > 2:
         raise ValueError("Calendar missing or stale")
-    return dict(
-        date=str(today),
-        repos=sorted(repos),
-        pr_count=prs["total_count"],
-        merged=merged["total_count"],
-        commits=commits["total_count"],
-        prs=[
+    return {
+        "date": str(today),
+        "repos": sorted(repos),
+        "pr_count": prs["total_count"],
+        "merged": merged["total_count"],
+        "commits": commits["total_count"],
+        "prs": [
             [
                 p["html_url"],
                 p["title"],
@@ -55,9 +55,9 @@ def collect():
             ]
             for p in prs["items"]
         ],
-        start=days[0][0],
-        levels="".join(v for _, v in days),
-    )
+        "start": days[0][0],
+        "levels": "".join(v for _, v in days),
+    }
 
 
 if __name__ == "__main__":
