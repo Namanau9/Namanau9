@@ -1,0 +1,27 @@
+name: Validate profile
+on:
+  pull_request:
+  push:
+    branches-ignore: [gh-pages]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+          node --check docs/game.js
+          node --check docs/world.js
+          git diff --exit-code
+      - name: Smoke test refresh on the review branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/redesign/codebound'
+        run: |
+          python3 scripts/fetch.py
+          python3 scripts/build.py
+          python3 scripts/validate.py

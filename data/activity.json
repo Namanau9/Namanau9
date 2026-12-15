@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-15",
+  "repos": [
+    [
+      "CloakTalk",
+      "JavaScript",
+      "2026-06-23",
+      false
+    ],
+    [
+      "DeskyMate",
+      "Python",
+      "2026-03-06",
+      false
+    ],
+    [
+      "Evo-Drive",
+      "Python",
+      "2026-08-28",
+      false
+    ],
+    [
+      "Face-Emo-Detector-V2",
+      "Python",
+      "2026-05-03",
+      false
+    ],
+    [
+      "Face-Emotion-Analyser",
+      "Python",
+      "2026-02-18",
+      false
+    ],
+    [
+      "Mental-Health-Analyser",
+      "Jupyter Notebook",
+      "2024-10-19",
+      false
+    ],
+    [
+      "Model_Hunter",
+      "JavaScript",
+      "2026-10-15",
+      false
+    ],
+    [
+      "Namanau9",
+      null,
+      "2026-08-12",
+      false
+    ],
+    [
+      "Parkinsons-Voice-Analyser",
+      "Jupyter Notebook",
+      "2026-02-13",
+      false
+    ],
+    [
+      "Pixel_Portfolio",
+      "TypeScript",
+      "2026-02-23",
+      false
+    ],
+    [
+      "ReWasteAI",
+      "Jupyter Notebook",
+      "2025-10-12",
+      false
+    ],
+    [
+      "VaultRAG",
+      null,
+      "2026-10-17",
+      true
+    ],
+    [
+      "ai-contract-analyser",
+      "Python",
+      "2026-08-14",
+      false
+    ],
+    [
+      "ai-contract-risk-analyzer",
+      "Python",
+      "2026-08-14",
+      false
+    ],
+    [
+      "ai-workforce-simulator",
+      "Python",
+      "2026-08-21",
+      false
+    ],
+    [
+      "crop-disease-detector",
+      "Python",
+      "2026-02-27",
+      false
+    ],
+    [
+      "dl",
+      "Python",
+      "2026-11-01",
+      false
+    ],
+    [
+      "enterprise-agent-control-plane",
+      "Python",
+      "2026-08-20",
+      false
+    ],
+    [
+      "freefall",
+      null,
+      "2026-12-15",
+      true
+    ],
+    [
+      "ghfind",
+      null,
+      "2026-12-15",
+      true
+    ],
+    [
+      "nl_to_sql",
+      "Python",
+      "2026-08-13",
+      false
+    ],
+    [
+      "nlp",
+      "Python",
+      "2026-10-21",
+      false
+    ],
+    [
+      "nuclear-insights-dashboard",
+      "TypeScript",
+      "2026-04-25",
+      false
+    ],
+    [
+      "real_time_Transcription",
+      "Python",
+      "2026-12-09",
+      false
+    ],
+    [
+      "repowise",
+      null,
+      "2026-12-15",
+      true
+    ],
+    [
+      "rope",
+      null,
+      "2026-12-15",
+      true
+    ]
+  ],
+  "pr_count": 10,
+  "merged": 2,
+  "commits": 292,
+  "prs": [
+    [
+      "https://github.com/FindAny/ghfind/pull/692",
+      "fix(cli): wait for queued scans to complete",
+      "open"
+    ],
+    [
+      "https://github.com/FindAny/ghfind/pull/691",
+      "docs: clarify what the public ghfind checkout includes",
+      "open"
+    ],
+    [
+      "https://github.com/FindAny/ghfind/pull/690",
+      "test(python): read scoring fixtures as UTF-8",
+      "open"
+    ],
+    [
+      "https://github.com/walidboulanouar/freefall/pull/273",
+      "Keep provider HTTP pools isolated by event loop",
+      "open"
+    ],
+    [
+      "https://github.com/walidboulanouar/freefall/pull/241",
+      "Commit task changes and history together",
+      "open"
+    ]
+  ],
+  "start": "2025-12-14",
+  "levels": "0000000000000000000000000000000000000000000000000000000000000100001000010001000000100000000000000000000000000000000000000010000000001000000010000000000000001100000000000000000000000000000000010000000000000000000000000000010000000000000000111423000032400000030000000000110110000001000000000000010000000000000100010000000000100000000000000000000000000000000000003000001"
+}
