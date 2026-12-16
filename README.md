@@ -265,9 +265,9 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-15 UTC** · 26 public repositories (21 non-forks) · 292 indexed commits · 11 public PRs opened · 3 merged
+**2026-12-16 UTC** · 26 public repositories (21 non-forks) · 298 indexed commits · 12 public PRs opened · 4 merged
 
-**Level 5** · 427 XP · 73 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+**Level 5** · 443 XP · 57 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
 The dungeon starts 2025-12-14. Read down each week, then across. GitHub’s public calendar shows **33 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
 
@@ -275,11 +275,11 @@ Python × 14 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2
 
 **Latest public pull requests**
 
+- **merged** · [Namanau9 #3](https://github.com/Namanau9/Namanau9/pull/3) · Catch browser exceptions and verify puzzle retries on desktop and mobile
 - **merged** · [Namanau9 #1](https://github.com/Namanau9/Namanau9/pull/1) · The Codebound Chronicles • illustrated profile and playable Outer Ring
 - **open** · [ghfind #692](https://github.com/FindAny/ghfind/pull/692) · fix(cli): wait for queued scans to complete
 - **open** · [ghfind #691](https://github.com/FindAny/ghfind/pull/691) · docs: clarify what the public ghfind checkout includes
 - **open** · [ghfind #690](https://github.com/FindAny/ghfind/pull/690) · test(python): read scoring fixtures as UTF-8
-- **open** · [freefall #273](https://github.com/walidboulanouar/freefall/pull/273) · Keep provider HTTP pools isolated by event loop
 
 **Recently pushed repositories** · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01) · [nlp](https://github.com/Namanau9/nlp) (2026-10-21)
 
@@ -325,7 +325,7 @@ I play games to explore somebody else’s world and draw when I want to make my 
 <details>
 <summary>▧ A loose panel behind the terminal</summary>
 
-> The last librarian at Deployment Frontier says “Your future self has filed a documentation issue.”
+> A night porter at Zenera Guild says “You can leave the side quest for tomorrow.”
 
 **Secret boss** · The Last Tiny Change<br>
 **Cheat code** · Write down the idea. Close the laptop.<br>
