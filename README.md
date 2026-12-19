@@ -265,7 +265,7 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-18 UTC** · 26 public repositories (21 non-forks) · 299 indexed commits · 12 public PRs opened · 5 merged
+**2026-12-19 UTC** · 26 public repositories (21 non-forks) · 299 indexed commits · 12 public PRs opened · 5 merged
 
 **Level 5** · 454 XP · 46 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
@@ -325,7 +325,7 @@ I play games to explore somebody else’s world and draw when I want to make my 
 <details>
 <summary>▧ A loose panel behind the terminal</summary>
 
-> A courier at Research Archives says “The map is cached. The weather is not.”
+> A lost compiler at Uncharted Territory says “I found a TODO older than this guild.”
 
 **Secret boss** · The Last Tiny Change<br>
 **Cheat code** · Write down the idea. Close the laptop.<br>
