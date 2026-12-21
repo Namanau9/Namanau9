@@ -265,21 +265,21 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-19 UTC** · 26 public repositories (21 non-forks) · 299 indexed commits · 12 public PRs opened · 5 merged
+**2026-12-21 UTC** · 27 public repositories (21 non-forks) · 300 indexed commits · 15 public PRs opened · 6 merged
 
-**Level 5** · 454 XP · 46 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+**Level 5** · 465 XP · 35 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
-The dungeon starts 2025-12-14. Read down each week, then across. GitHub’s public calendar shows **34 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
+The dungeon starts 2025-12-21. Read down each week, then across. GitHub’s public calendar shows **37 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
 
 Python × 14 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2
 
 **Latest public pull requests**
 
+- **open** · [repowise #7746](https://github.com/repowise-dev/repowise/pull/7746) · fix(savings): honor the exact saved --since cutoff
+- **merged** · [repowise #7745](https://github.com/repowise-dev/repowise/pull/7745) · fix(events): handle UTC cutoffs and oversized relative windows
+- **open** · [register #66592](https://github.com/is-a-dev/register/pull/66592) · Prepare Vercel DNS records for namanau.is-a.dev
 - **merged** · [Namanau9 #3](https://github.com/Namanau9/Namanau9/pull/3) · Catch browser exceptions and verify puzzle retries on desktop and mobile
 - **merged** · [Namanau9 #1](https://github.com/Namanau9/Namanau9/pull/1) · The Codebound Chronicles • illustrated profile and playable Outer Ring
-- **open** · [ghfind #692](https://github.com/FindAny/ghfind/pull/692) · fix(cli): wait for queued scans to complete
-- **open** · [ghfind #691](https://github.com/FindAny/ghfind/pull/691) · docs: clarify what the public ghfind checkout includes
-- **open** · [ghfind #690](https://github.com/FindAny/ghfind/pull/690) · test(python): read scoring fixtures as UTF-8
 
 **Recently pushed repositories** · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01) · [nlp](https://github.com/Namanau9/nlp) (2026-10-21)
 
@@ -314,7 +314,7 @@ Python × 14 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2
 ## Quest journal
 
 - **Completed** · Zenera Labs internship, competition entries and the VoxStream recording workflow.
-- **Active trail** · Latest public work appears in the [review queue](#impact-report). Namanau9 is the most recent submission in this snapshot.
+- **Active trail** · Latest public work appears in the [review queue](#impact-report). repowise is the most recent submission in this snapshot.
 - **Upcoming** · Practice load testing and learn which parts of a backend fail first under pressure.
 - **Legendary** · Build production systems that recover gracefully, explore AI security and keep contributing upstream.
 
@@ -325,7 +325,7 @@ I play games to explore somebody else’s world and draw when I want to make my 
 <details>
 <summary>▧ A loose panel behind the terminal</summary>
 
-> A lost compiler at Uncharted Territory says “I found a TODO older than this guild.”
+> The last librarian at Python Forest says “I saved your seat. Did you save your work?”
 
 **Secret boss** · The Last Tiny Change<br>
 **Cheat code** · Write down the idea. Close the laptop.<br>
