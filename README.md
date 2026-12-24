@@ -265,23 +265,23 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-22 UTC** · 27 public repositories (21 non-forks) · 300 indexed commits · 15 public PRs opened · 6 merged
+**2026-12-24 UTC** · 28 public repositories (22 non-forks) · 320 indexed commits · 15 public PRs opened · 7 merged
 
-**Level 5** · 465 XP · 35 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+**Level 6** · 500 XP · 100 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
-The dungeon starts 2025-12-21. Read down each week, then across. GitHub’s public calendar shows **37 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
+The dungeon starts 2025-12-21. Read down each week, then across. GitHub’s public calendar shows **38 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
 
-Python × 14 · Jupyter Notebook × 3 · JavaScript × 2 · TypeScript × 2
+Python × 14 · Jupyter Notebook × 3 · TypeScript × 3 · JavaScript × 2
 
 **Latest public pull requests**
 
 - **open** · [repowise #7746](https://github.com/repowise-dev/repowise/pull/7746) · fix(savings): honor the exact saved --since cutoff
 - **merged** · [repowise #7745](https://github.com/repowise-dev/repowise/pull/7745) · fix(events): handle UTC cutoffs and oversized relative windows
-- **open** · [register #66592](https://github.com/is-a-dev/register/pull/66592) · Prepare Vercel DNS records for namanau.is-a.dev
+- **merged** · [register #66592](https://github.com/is-a-dev/register/pull/66592) · Prepare Vercel DNS records for namanau.is-a.dev
 - **merged** · [Namanau9 #3](https://github.com/Namanau9/Namanau9/pull/3) · Catch browser exceptions and verify puzzle retries on desktop and mobile
 - **merged** · [Namanau9 #1](https://github.com/Namanau9/Namanau9/pull/1) · The Codebound Chronicles • illustrated profile and playable Outer Ring
 
-**Recently pushed repositories** · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01) · [nlp](https://github.com/Namanau9/nlp) (2026-10-21)
+**Recently pushed repositories** · [rift-runner](https://github.com/Namanau9/rift-runner) (2026-12-22) · [real_time_Transcription](https://github.com/Namanau9/real_time_Transcription) (2026-12-09) · [dl](https://github.com/Namanau9/dl) (2026-11-01)
 
 [Activity and scoring notes](MAINTENANCE.md)
 
@@ -325,7 +325,7 @@ I play games to explore somebody else’s world and draw when I want to make my 
 <details>
 <summary>▧ A loose panel behind the terminal</summary>
 
-> A night porter at Neural Wastelands says “Your future self has filed a documentation issue.”
+> A courier at Database Mines says “A quiet log is worth checking twice.”
 
 **Secret boss** · The Last Tiny Change<br>
 **Cheat code** · Write down the idea. Close the laptop.<br>
