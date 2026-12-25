@@ -265,11 +265,11 @@ A clean accuracy score hides how a model responds to changed inputs. I built the
 
 ![Activity dungeon and language chart. Text equivalent and scoring below.](docs/art/xp.svg)
 
-**2026-12-24 UTC** · 28 public repositories (22 non-forks) · 320 indexed commits · 15 public PRs opened · 7 merged
+**2026-12-25 UTC** · 28 public repositories (22 non-forks) · 322 indexed commits · 15 public PRs opened · 8 merged
 
-**Level 6** · 500 XP · 100 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
+**Level 6** · 512 XP · 88 to next level. Fictional game points only. Each indexed public commit earns 1, each non-fork public repository 5 and each merged public PR 10. Levels start at 1 and advance every 100 XP.
 
-The dungeon starts 2025-12-21. Read down each week, then across. GitHub’s public calendar shows **38 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
+The dungeon starts 2025-12-21. Read down each week, then across. GitHub’s public calendar shows **39 active days**. Brighter rooms mark more activity. The chart counts primary languages across non-forks.
 
 Python × 14 · Jupyter Notebook × 3 · TypeScript × 3 · JavaScript × 2
 
@@ -325,7 +325,7 @@ I play games to explore somebody else’s world and draw when I want to make my 
 <details>
 <summary>▧ A loose panel behind the terminal</summary>
 
-> A courier at Database Mines says “A quiet log is worth checking twice.”
+> A lost compiler at Deployment Frontier says “The map is cached. The weather is not.”
 
 **Secret boss** · The Last Tiny Change<br>
 **Cheat code** · Write down the idea. Close the laptop.<br>
